@@ -1,0 +1,36 @@
+--- ERROR ---
+3 validation errors for UserInfo
+name
+  Field required [type=missing, input_value={'姓名': '王五', '年...': ['Java', 'Docker']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+age
+  Field required [type=missing, input_value={'姓名': '王五', '年...': ['Java', 'Docker']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+skills
+  Field required [type=missing, input_value={'姓名': '王五', '年...': ['Java', 'Docker']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+--- RAW OUTPUT ---
+{
+  "姓名": "王五",
+  "年龄": 20,
+  "技能": ["Java", "Docker"]
+}
+
+--- ERROR ---
+3 validation errors for UserInfo
+name
+  Field required [type=missing, input_value={'姓名': '王五', '年...': ['Java', 'Docker']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+age
+  Field required [type=missing, input_value={'姓名': '王五', '年...': ['Java', 'Docker']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+skills
+  Field required [type=missing, input_value={'姓名': '王五', '年...': ['Java', 'Docker']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+--- RAW OUTPUT ---
+{
+  "姓名": "王五",
+  "年龄": 20,
+  "技能": ["Java", "Docker"]
+}
+
